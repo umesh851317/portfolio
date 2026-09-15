@@ -56,7 +56,7 @@ const Home = () => {
                                                  View Projects
                                           </Link>
 
-                                          <a href="https://drive.google.com/file/d/1BOezNPrJptISlwpu2DCdtSMYBvZx7Av-/view?usp=drive_link"
+                                          <a href="https://drive.google.com/file/d/18ljc1IQEmwOzXSDXktKafVoVxO6mApV0/view?usp=drive_link"
                                                  target="_blank"
                                                  className="rounded-xl border border-gray-500 px-5 py-3 max-lg:py-1 font-semibold transition hover:border-white hover:bg-white hover:text-black">
                                                  View Resume
