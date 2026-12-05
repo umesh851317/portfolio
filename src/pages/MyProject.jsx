@@ -20,7 +20,7 @@ const MyProject = () => {
       <div className="space-y-10 ">
         {projects.map((project, index) => (
           <div
-            key={project.id}
+            key={index}
             className={`border-b-4 pb-5 grid lg:grid-cols-2 gap-12 items-center ${index % 2 !== 0 ? "lg:[&>*:first-child]:order-2" : ""
               }`}
           >
